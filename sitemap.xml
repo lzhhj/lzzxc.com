@@ -6,6 +6,24 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.lzzxc.com/2026/12/01/bikeradar-podcast-now-available-to-watch-on-apple-podcasts/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.lzzxc.com/2026/12/01/tackling-my-first-200km-ride-lessons-from-the-longest-journey-on-two-wheels/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.lzzxc.com/2026/12/01/teenager-ezra-bateman-clocks-fastest-time-at-british-national-hill-climb-championships/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.lzzxc.com/2026/11/20/how-do-i-maintain-my-bicycle-chainain/</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -4648,6 +4666,11 @@
   </url>
   <url>
     <loc>https://www.lzzxc.com/category/flash-news/page/28/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.lzzxc.com/category/flash-news/page/29/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>

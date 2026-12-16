@@ -1,0 +1,74 @@
+{
+  "mode": "adsense",
+  "global": {
+    "adEnabled": 1,
+    "adsense": {
+      "client": "ca-pub-8421723631335894"
+    },
+    "adx": {
+      "networkCode": ""
+    }
+  },
+  "analytics": {
+    "enabled": 1,
+    "gaId": "G-X7PK553M7J"
+  },
+  "auto": {
+    "enabled": 1
+  },
+  "interstitial": {
+    "enabled": 0,
+    "adUnit": ""
+  },
+  "anchor": {
+    "enabled": 0,
+    "format": "horizontal",
+    "position": "bottom"
+  },
+  "pages": {
+    "home": [
+      {
+        "id": "home-list-inline",
+        "type": "adsense",
+        "format": "auto",
+        "fullWidth": true,
+        "selector": ".default-post-list-item",
+        "listPosition": 2,
+        "enabled": 1
+      }
+    ],
+    "single": [
+      {
+        "id": "single-content-top",
+        "type": "adsense",
+        "format": "auto",
+        "fullWidth": true,
+        "selector": ".single-content-inner",
+        "position": "beforebegin",
+        "enabled": 1
+      },
+      {
+        "id": "single-content-paragraph",
+        "type": "adsense",
+        "format": "auto",
+        "fullWidth": true,
+        "selector": ".single-content-inner p.wp-block-paragraph",
+        "listPosition": 4,
+        "position": "afterend",
+        "enabled": 0
+      }
+    ],
+    "archive": [
+      {
+        "id": "archive-list-inline",
+        "type": "adsense",
+        "format": "auto",
+        "fullWidth": true,
+        "selector": ".default-post-list-item",
+        "listPosition": 3,
+        "enabled": 1
+      }
+    ],
+    "default": []
+  }
+}

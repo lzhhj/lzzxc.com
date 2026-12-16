@@ -1,0 +1,130 @@
+{
+  "mode": "adx",
+  "global": {
+    "networkCode": "23350486898",
+    "adEnabled": 1,
+    "gaId": "G-G7G484LSDR"
+  },
+  "interstitial": {
+    "enabled": 1,
+    "adUnit": "/23350486898/fingercenter.moulat.com-openAd"
+  },
+  "anchor": {
+    "enabled": 1,
+    "adUnit": "/23350486898/fingercenter.moulat.com-anchor",
+    "position": "bottom"
+  },
+  "pages": {
+    "index.html": [
+      {
+        "adUnit": "/23350486898/fingercenter.moulat.com-home",
+        "sizes": [
+          [
+            300,
+            250
+          ]
+        ],
+        "selector": ".ad-placeholder-top",
+        "enabled": 1
+      },
+      {
+        "adUnit": "/23342675536/home-list-inline",
+        "sizes": [
+          [
+            300,
+            250
+          ]
+        ],
+        "selector": ".ad-placeholder-list",
+        "listPosition": 0,
+        "enabled": 0
+      },
+      {
+        "adUnit": "/23342675536/home-category-inline",
+        "sizes": [
+          [
+            300,
+            250
+          ]
+        ],
+        "selector": ".ad-placeholder-category",
+        "categoryPosition": 0,
+        "enabled": 0
+      }
+    ],
+    "types.html": [
+      {
+        "adUnit": "/23350486898/fingercenter.moulat.com-type",
+        "sizes": [
+          [
+            300,
+            250
+          ]
+        ],
+        "selector": ".ad-placeholder-top",
+        "enabled": 1
+      },
+      {
+        "adUnit": "/23342675536/list-inline",
+        "sizes": [
+          [
+            300,
+            250
+          ]
+        ],
+        "selector": ".ad-placeholder-list",
+        "listPosition": 0,
+        "enabled": 0
+      }
+    ],
+    "games.html": [
+      {
+        "adUnit": "/23350486898/fingercenter.moulat.com-details",
+        "sizes": [
+          [
+            300,
+            250
+          ]
+        ],
+        "selector": ".ad-placeholder-top",
+        "enabled": 1
+      },
+      {
+        "adUnit": "/23342675536/detail-bottom-banner",
+        "sizes": [
+          [
+            300,
+            250
+          ]
+        ],
+        "selector": ".ad-placeholder-bottom",
+        "enabled": 0
+      }
+    ],
+    "play.html": [
+      {
+        "adUnit": "/23350486898/fingercenter.moulat.com-details",
+        "sizes": [
+          [
+            300,
+            250
+          ]
+        ],
+        "selector": ".ad-placeholder-top",
+        "enabled": 1
+      },
+      {
+        "adUnit": "/23342675536/play-bottom-banner",
+        "sizes": [
+          [
+            300,
+            250
+          ]
+        ],
+        "selector": ".ad-placeholder-bottom",
+        "enabled": 0
+      }
+    ],
+    "default": []
+  }
+}

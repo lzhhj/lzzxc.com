@@ -1,6 +1,6 @@
 const fs = require('fs');
 const data = JSON.parse(fs.readFileSync('do-not-cite.json', 'utf8'));
-const order = ['flash-news', 'bike-maintenance', 'cycling-gear', 'road-cycling', 'mountain-biking', 'bike-culture', 'cycling-tales'];
+const order = ['flash-news', 'bike-maintenance', 'cycling-gear', 'road-cycling', 'mountain-biking', 'bike-culture', 'cycling-tales', 'e-bikes-commuting', 'gravel-riding', 'bike-touring-bikepacking', 'indoor-training', 'cycling-nutrition'];
 
 function esc(s) {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
